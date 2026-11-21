@@ -15,10 +15,12 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Roboto+Condensed:ital,wght@0,700;0,800;1,700;1,800&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-400.woff) format('woff')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/inter-500.woff) format('woff')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/inter-600.woff) format('woff')}
+@font-face{font-family:'Roboto Condensed';font-style:italic;font-weight:700;font-display:swap;src:url(/fonts/roboto-condensed-700-italic.woff) format('woff')}
+@font-face{font-family:'Roboto Condensed';font-style:italic;font-weight:800;font-display:swap;src:url(/fonts/roboto-condensed-800-italic.woff) format('woff')}
 html{scroll-behavior:smooth}
 body{margin:0}
 a{color:#0B7BC4}a:hover{color:#0B5E95}
@@ -260,6 +262,7 @@ info@fijnerwerken.nl
 <label for="bericht" style="font-size: 14px; font-weight: 600">Waar loop je tegenaan?</label>
 <textarea id="bericht" name="bericht" required rows="5" style="font: inherit; font-size: 16px; padding: 12px 14px; border: 1.5px solid #C8D2DC; border-radius: 10px; box-sizing: border-box; resize: vertical"></textarea>
 </div>
+<p style="margin: 0; font-size: 14px; line-height: 1.5; color: #475260">We gebruiken je gegevens alleen om op je bericht te reageren. Lees meer in onze <a href="/privacy.html">privacyverklaring</a>.</p>
 <button type="submit" style="align-self: flex-start; background: #0B7BC4; color: #FFFFFF; font: inherit; font-weight: 600; font-size: 16px; padding: 15px 26px; border: none; border-radius: 10px; min-height: 48px; cursor: pointer">Verstuur bericht</button>
 </form>
 </div>
@@ -269,11 +272,12 @@ info@fijnerwerken.nl
 <div style="max-width: 1200px; margin: 0 auto; padding: 48px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; font-size: 14px; line-height: 1.6">
 <div style="display: flex; flex-direction: column; gap: 6px">
 <span style="display: flex; align-items: center; gap: 10px"><svg width="44" height="24" viewBox="0 0 79.35 44.00" aria-hidden="true"><path d="M9.35 0.00 L32.35 0.00 L30.44 9.00 L17.44 9.00 L15.53 18.00 L24.53 18.00 L22.83 26.00 L13.83 26.00 L10.00 44.00 L0.00 44.00Z" fill="#FFFFFF"></path><path d="M35.35 0.00 L45.35 0.00 L44.11 27.00 L52.30 12.00 L57.30 12.00 L59.11 27.00 L69.35 0.00 L79.35 0.00 L62.00 44.00 L52.00 44.00 L50.98 30.00 L44.00 44.00 L34.00 44.00Z" fill="#FFFFFF"></path><path d="M69.35 0.00 L79.35 0.00 L62.00 44.00 L52.00 44.00 L59.11 27.00Z" fill="#4DB8FF"></path></svg><span style="font-family: 'Roboto Condensed', Inter, sans-serif; font-weight: 800; font-style: italic; text-transform: uppercase; font-size: 20px; color: #FFFFFF">Fijner Werken</span></span>
-<span>Fijner Werken · KvK 98473557</span>
+<span>Fijner Werken (eenmanszaak) · Oude Rijksweg 503A, 7954 GK Rouveen · KvK 98473557 · Btw-id NL005333961B15</span>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
 <a href="mailto:info@fijnerwerken.nl" style="color: #E3E9EF">info@fijnerwerken.nl</a>
 <a href="https://app.fijnerwerken.nl" style="color: #E3E9EF">Inloggen app</a>
+<a href="/privacy.html" style="color: #E3E9EF">Privacyverklaring</a>
 <span>© 2026 Fijner Werken</span>
 </div>
 </div>
