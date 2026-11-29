@@ -235,9 +235,7 @@ info@fijnerwerken.nl
 
 </div>
 </div>
-<form name="contact" method="POST" action="/bedankt.html" data-netlify="true" netlify-honeypot="bot-field" style="flex: 999 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid #E2E8EE; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 18px; box-sizing: border-box">
-<input type="hidden" name="form-name" value="contact">
-<p hidden><label>Niet invullen: <input name="bot-field"></label></p>
+<form id="contact" name="contact" method="POST" action="mailto:info@fijnerwerken.nl" style="flex: 999 1 480px; min-width: 0; background: #FFFFFF; border: 1px solid #E2E8EE; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; gap: 18px; box-sizing: border-box">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px">
 <div style="display: flex; flex-direction: column; gap: 8px">
 <label for="naam" style="font-size: 14px; font-weight: 600">Naam</label>
@@ -264,6 +262,7 @@ info@fijnerwerken.nl
 </div>
 <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #475260">We gebruiken je gegevens alleen om op je bericht te reageren. Lees meer in onze <a href="/privacy.html">privacyverklaring</a>.</p>
 <button type="submit" style="align-self: flex-start; background: #0B7BC4; color: #FFFFFF; font: inherit; font-weight: 600; font-size: 16px; padding: 15px 26px; border: none; border-radius: 10px; min-height: 48px; cursor: pointer">Verstuur bericht</button>
+<p style="margin: 0; font-size: 13px; color: #475260">Je bericht opent in je eigen mailprogramma, klaar om te versturen.</p>
 </form>
 </div>
 </section>
@@ -284,5 +283,13 @@ info@fijnerwerken.nl
 </footer>
 
 </div>
+<script>
+document.getElementById("contact").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var f = e.target, v = function (n) { return (f.elements[n].value || "").trim(); };
+  var tekst = "Naam: " + v("naam") + "\nBedrijf: " + v("bedrijf") + "\nE-mail: " + v("email") + "\nTelefoon: " + v("telefoon") + "\n\n" + v("bericht");
+  window.location.href = "mailto:info@fijnerwerken.nl?subject=" + encodeURIComponent("Contact via website – " + v("naam")) + "&body=" + encodeURIComponent(tekst);
+});
+</script>
 </body>
 </html>
